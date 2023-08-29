@@ -1,4 +1,4 @@
-Bitácora del programa de capacitación, 16 de agosto 2023
+Bitácora del programa de capacitación,23 de agosto 2023
 
 Esta semana aprendimos varios comandos útiles para utilizar de mejor forma Linux y ROS, con el objetivo de conectar el bot al pc y conseguir que se moviera.
 
