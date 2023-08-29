@@ -1,3 +1,5 @@
+Bitácora del programa de capacitación, 16 de agosto 2023
+
 Esta semana aprendimos varios comandos útiles para utilizar de mejor forma Linux y ROS, con el objetivo de conectar el bot al pc y conseguir que se moviera.
 
 El desafío lo afrontamos en conjunto como equipo, turnandonos el computador para cada uno escribir ciertos comandos. La clase para esto fue esencial, junto a la guía para dummies, pues nos permitió aprender estos comandos y entender mejor los conceptos.
