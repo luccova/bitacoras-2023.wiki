@@ -2,11 +2,10 @@ Bitácora del programa de capacitación, 30 de agosto 2023
 
 Esta semana en el programa de capacitación vimos una noticia que trataba sobre inteligencia artificial en estadios, con sus beneficios, como por ejemplo seguridad al interior del estadio y sus desventajas como podría ser la discriminación arbitraria. Con respecto a materia, repasamos lo que son los tópicos, los subscribers y publishers y que era un mensaje. En resumen, es la forma que tiene de comunicarse el robot con el programa y realizar diversas acciones. El desafío semanal fue pasar el test de manejo.
 
-El desafío lo pudimos enfrentar gracias a lo visto en clases, en particular, gracias a los ejemplos sobre publishers y subscribers y a la plantilla entregada porque nos ayudó a aterrizar los conceptos y la plantilla de código solo la tuvimos que rellenar. Cuando programamos inicialmente el robot para controlarlo, notamos que debíamos hacerlo con 
+El desafío lo pudimos enfrentar gracias a lo visto en clases, en particular, gracias a los ejemplos sobre publishers y subscribers y a la plantilla entregada porque nos ayudó a aterrizar los conceptos y la plantilla de código solo la tuvimos que rellenar. Para enfrentar el desafío, testeamos las velocidades del robot para saber cuales valores eran más adecuados utilizando echo en ubuntu. Luego, definimos dos funciones lineales, que ajustaban la velocidad lineal y la angular del robot suscribiendo a los comandos del mando RT para avanzar, LT para retroceder y el análogo izquierdo para girar.
 
+Tuvimos dos dificultades mayores en este desafío, la primera era que no conseguíamos abrir la plantilla de código, pero pidiendo ayuda principalmente y revisando contenido de capacitaciones pasadas, lo pudimos solucionar. Lo segundo que pasó, es que el manejo del robot era incómodo al momento de doblar, pues uno se debía detener completamente para realizar un giro. Notamos rápidamente que esto se debía a que el bot tenía un límite de velocidad en las ruedas, problema que sorteamos modificando la ecuación del movimiento lineal, que inicialmente era $v_{lineal}=-(1-z)+(1-y)$ y lo pasamos a $-(1-z)+\frac{(1-y)}{2}$
 
-¿Cómo enfrentaste el desafío?
-¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
 ¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
 Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
 ¿Qué aprendizajes obtuviste al realizar el desafío?
