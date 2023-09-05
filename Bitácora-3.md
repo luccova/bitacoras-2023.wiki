@@ -1,1 +1,1 @@
-pene
+Bitácora del programa de capacitación, 30 de agosto 2023
