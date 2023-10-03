@@ -1,3 +1,5 @@
+Bitácora del programa de capacitación, 27 de Septiembre 2023
+
 
 
 Mencionar las actividades realizadas respecto al curso y el desafío semanal
