@@ -1,10 +1,10 @@
 Bitácora del programa de capacitación, 27 de Septiembre 2023
 
+Desafío semanal: Esta semana, el desafío era implementar un algoritmo que permitiera que el bot se detuviera al estar cerca de un pato, para ello debíamos ocupar lo aprendido de la semana pasada, y también publishers y subscribers de ROS.
 
+Grupo 3 vs adversidad Electric Bogaloo: Alguna semana no tendremos complicaciones ajenas al desafío semanal, yo lo sé. La falla de esta semana fue que perdimos todo lo avanzado en la semana anterior. Tuvimos que calibrar de nuevo el algoritmo para detectar el color amarillo de los patos y la función para medir distancia, lo que nos tomó la primera mitad de la capacitación. No sabemos porqué no se guardo lo avanzado la semana anterior pero así fue, otra cosa que nos pasa como grupo. Sin embargo, una vez realizado esto, nos dispusimos a completar el desafío semanal. Lo visto en clases fue muy útil pues comprendí lo que eran los niveles de autonomía, por lo que sabía que era a lo que debíamos llegar. Además que estaba muy detallada la forma de hacer los publishers y los subscribers. 
+Nuestra idea inicial era no crear un programa intermedio y trabajar dentro del template.py, pero nos dimos cuenta que era mucho más fácil si implementabamos un programa intermedio que discernia si debía frenar o no. Eso fue quizás lo más difícil del desafío, tener que mover todo el código de un programa a otro para hacer este intermediario que se comunica con las ruedas. No alcanzamos a terminar, nuevamente por la falta de tiempo producida por un factor no controlable, pero que consigamos avanzar con tiempo acotado me da la seguridad de que como grupo, el día que no pase nada raro, conseguiremos terminar a tiempo el desafío.
 
-Mencionar las actividades realizadas respecto al curso y el desafío semanal
-¿Cómo enfrentaste el desafío?
-¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
-¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
-Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
+Que aprendimos?: Esta semana aprendí sobre niveles de autonomía, un poco más de visión 3D, a estar dispuesto siempre a enfrentar los imprevistos y sobre los tipos de autonomía, en particular la autonomía paralela, que es la que utilizamos para manejar los robots. *se saca la credencial* Siento que Duckietown me está cambiando para bien como persona, disfruto mucho el ramo y tiene un gran equipo docente detrás, alegran mis miércoles, sigan así :D *se pone la credencial* Espero seguir creciendo y aprender mucho más en la compañía.
+
 ¿Qué aprendizajes obtuviste al realizar el desafío?
