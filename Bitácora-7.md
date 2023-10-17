@@ -1,10 +1,9 @@
+Bitácora del programa de capacitación, 11 de Octubre 2023
 
+Esta semana debíamos completar el desafío de deep learning de la semana anterior que no alcanzamos a realizar. Además, fue la repartición de los proyectos que trabajaremos a final de semestre y avanzamos en la carta gantt.
 
+Para el tema del desafío de la semana pasada, gracias a lo visto la anterior capacitación sobre inteligencia artificial, fue muy fácil y rápido completar este desafío porque era reemplazar las cosas de la plantilla. El único inconveniente fue que habíamos escrito mal la ubicación de la data de los bias y los pesos, pero una vez resuelto esto completamos el desafío satisfactoriamente. Gracias a ello, intentamos nuevamente implementar el freno de emergencia para patos porque nos quedaba mucho tiempo. Avanzamos algo, pero no terminamos principalmente porque se vino la mejor parte de la clase, por lo que dudo que alguna vez lo debamos implementar.
 
+Ahora lo entretenido, primero lo primero, nadie de mi grupo quería el proyecto que nos asignaron. Llegamos a la conclusión de que nos calzaron con el proyecto porque debió haber sido el único proyecto con contraparte que no le habían asignado a nadie y dada nuestra racha de mala suerte desde la tercera o segunda semana, obviamente nos iba a tocar a nosotros. Sin embargo, una vez nos explicaron de que trataba realmente el proyecto siento que nos motivamos más. Tenemos que implementar un sistema de odometría para recrear en 3D tuberías utilizando un lidar, que es como un sonar pero con láser. A mi en lo personal me es muy indiferente el tema, pero daré lo mejor de mí en la realización de este trabajo porque es una de las cosas que he aprendido durante mi paso por la universidad. También hicimos algo poco de la carta gantt.
 
-Mencionar las actividades realizadas respecto al curso y el desafío semanal
-¿Cómo enfrentaste el desafío?
-¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
-¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
-Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
-¿Qué aprendizajes obtuviste al realizar el desafío?
+Con respecto a los aprendizajes de esta semana, alguien en mi grupo tiene un karma pésimo que nos afecta en las pequeñas cosas de duckietown como trabajos y temas de suerte (el único grupo al que le tocó un diluvio torrencial para ir a buscar el queque al buen pan), espero no ser yo por lo que voy a dedicarme a alinear mis chakras para que la segunda parte resulte todo bien. Ya tenía un conocimiento básico de lo que vimos la capacitación pasada sobre machine learning e inteligencia artificial, pero nunca está demás refrescar la memoria, también aprendí que no me gusta hacer cartas gantt pero que las tendré que hacer el resto de mi vida así que mejor hacernos amigos. 
